@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>juxtaposition</title>
+
+	<style>
+		/* typo */
+		@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Coral+Pixels&family=Michroma&family=Orbitron:wght@400..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+		body{  font-family: "Coral Pixels", serif;;}
+
+		/*mise en page*/
+		body {
+			margin: 0;
+			min-height: 100vh;
+			display: flex;
+
+		}
+		div{
+			flex: 1;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+		}
+
+		div { font-size: 15vh; }
+		#G { background-color: #ECE7E2;}
+		#D {background-color: #93B1C4;}
+
+		@media (orientation: portrait) {
+			body {
+				flex-direction: column;
+			}
+		}
+	</style>
+</head>
+<body>
+	
+	<div id="G">silly</div>
+	<div id="D">cat</div>
+
+</body>
+</html>
